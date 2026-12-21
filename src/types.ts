@@ -1,0 +1,3 @@
+export type Service = {id:string;name:string;description:string;price:number;duration_minutes:number;category:string;includes:string[];active:boolean;featured:boolean};
+export type Slot = {starts_at:string;ends_at:string};
+export type Booking = {id:string;booking_number:string;customer_name:string;customer_phone:string;service_name:string;price:number;starts_at:string;ends_at:string;status:string};
