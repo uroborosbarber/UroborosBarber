@@ -22,7 +22,7 @@ import type { Service, Slot } from './types';
 import Admin from './admin/Admin';
 import MisReservas from './MisReservas';
 
-const money = (n: number) => `$${n.toLocaleString('es-CO')}`;
+const money=(n:number)=>`$${(n*1000).toLocaleString('es-CO')}`;
 
 const wa = (text: string) =>
   `https://wa.me/${(import.meta.env.VITE_WHATSAPP_NUMBER || '').replace(/\D/g, '')}?text=${encodeURIComponent(text)}`;
