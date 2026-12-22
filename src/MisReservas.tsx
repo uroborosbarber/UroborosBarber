@@ -18,7 +18,7 @@ type BookingDetails = {
 };
 
 const money = (n: number) =>
-  `$${n.toLocaleString('es-CO')}`;
+  `$${(n * 1000).toLocaleString('es-CO')}`;
 
 const dateFormat = (date: string) =>
   new Date(date).toLocaleString('es-CO', {
