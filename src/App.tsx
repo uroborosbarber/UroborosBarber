@@ -559,6 +559,10 @@ function BookingModal({
               })}
             </p>
             <p>Número: <b>{success.booking_number}</b></p>
+<p className="muted" style={{marginTop:'12px', textAlign:'center'}}>
+  Guarda tu número de reserva. Lo necesitarás para consultar los detalles de tu cita más adelante.
+</p>
+
             <span className="status">CONFIRMADA</span>
 
             <a
